@@ -1,25 +1,25 @@
 class Gituppa < Formula
   desc "Your GitHub pull requests, grouped by what to do next, in your terminal"
   homepage "https://gituppa.thijskok.nl"
-  version "0.2.2"
+  version "0.3.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/thijskok/gituppa/releases/download/v0.2.2/gituppa-aarch64-apple-darwin.tar.xz"
-      sha256 "7002dbaff9e076bd651e35988cbe1118398fac24f04196f88c2e451445be8c7a"
+      url "https://github.com/thijskok/gituppa/releases/download/v0.3.0/gituppa-aarch64-apple-darwin.tar.xz"
+      sha256 "bab08a4f9421a7b1c520e395be275933e3e073944249dcae38b6986df560fdb9"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/thijskok/gituppa/releases/download/v0.2.2/gituppa-x86_64-apple-darwin.tar.xz"
-      sha256 "628ad2cb4160aa33d5434ad07acef0a13157d5489c31e04b78bbb2feb9838b67"
+      url "https://github.com/thijskok/gituppa/releases/download/v0.3.0/gituppa-x86_64-apple-darwin.tar.xz"
+      sha256 "a5ac37e7edc0faf8fdca1ed1b950bb0fecda2dd4825f138ef043879129ef12a5"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/thijskok/gituppa/releases/download/v0.2.2/gituppa-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "6eafb6c43833dec180997522f553c027b83f0fd1da765b708d0fb5f5c175b1ec"
+      url "https://github.com/thijskok/gituppa/releases/download/v0.3.0/gituppa-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "200b0fe8b23f275d8377c010142f927a0938e810c9e08206261a40de68416835"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/thijskok/gituppa/releases/download/v0.2.2/gituppa-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "6ccb69cb7f791cab19d5138323645076df177c6d3629940d25503fec6c04b5a1"
+      url "https://github.com/thijskok/gituppa/releases/download/v0.3.0/gituppa-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "8ec6ee80b1ae062a14ef65c7e95b307c90b81cf39740562ec5c800a25289811e"
     end
   end
   license "MIT"
